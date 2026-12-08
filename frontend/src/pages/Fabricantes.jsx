@@ -19,7 +19,7 @@ function Fabricantes() {
   const obtenerFabricantes = async () => {
     try {
       const respuesta = await fetch(
-        'http://localhost:3000/api/fabricantes'
+        'https://tecnophone-m4v7.onrender.com/api/fabricantes'
       );
 
       if (!respuesta.ok) {
@@ -57,7 +57,7 @@ function Fabricantes() {
 
     try {
       const respuesta = await fetch(
-        'http://localhost:3000/api/fabricantes',
+        'https://tecnophone-m4v7.onrender.com/api/fabricantes',
         {
           method: 'POST',
           headers: {
@@ -97,7 +97,7 @@ function Fabricantes() {
 
     try {
       const respuesta = await fetch(
-        `http://localhost:3000/api/fabricantes/${editando}`,
+        `https://tecnophone-m4v7.onrender.com/api/fabricantes/${editando}`,
         {
           method: 'PUT',
           headers: {
@@ -147,7 +147,7 @@ function Fabricantes() {
 
     try {
       const respuesta = await fetch(
-        `http://localhost:3000/api/fabricantes/${id}`,
+        `https://tecnophone-m4v7.onrender.com/api/fabricantes/${id}`,
         {
           method: 'DELETE'
         }

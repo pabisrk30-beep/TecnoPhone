@@ -21,7 +21,7 @@ function Articulos() {
   const obtenerArticulos = async () => {
     try {
       const respuesta = await fetch(
-        'http://localhost:3000/api/articulos'
+        'https://tecnophone-m4v7.onrender.com/api/articulos'
       );
 
       if (!respuesta.ok) {
@@ -45,8 +45,8 @@ function Articulos() {
       try {
         const [respuestaArticulos, respuestaFabricantes] =
           await Promise.all([
-            fetch('http://localhost:3000/api/articulos'),
-            fetch('http://localhost:3000/api/fabricantes')
+            fetch('https://tecnophone-m4v7.onrender.com/api/articulos'),
+            fetch('https://tecnophone-m4v7.onrender.com/api/fabricantes')
           ]);
 
         if (!respuestaArticulos.ok || !respuestaFabricantes.ok) {
@@ -98,7 +98,7 @@ function Articulos() {
 
     try {
       const respuesta = await fetch(
-        `http://localhost:3000/api/articulos/${id}`,
+        `https://tecnophone-m4v7.onrender.com/api/articulos/${id}`,
         {
           method: 'DELETE'
         }
@@ -148,8 +148,8 @@ function Articulos() {
     try {
       const respuesta = await fetch(
         editando
-          ? `http://localhost:3000/api/articulos/${editando}`
-          : 'http://localhost:3000/api/articulos',
+          ? `https://tecnophone-m4v7.onrender.com/api/articulos/${editando}`
+          : 'https://tecnophone-m4v7.onrender.com/api/articulos',
         {
           method: editando ? 'PUT' : 'POST',
           headers: {
