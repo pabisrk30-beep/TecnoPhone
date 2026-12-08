@@ -1,0 +1,70 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #e8eef8;
+  background: #080d18;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --fondo: #080d18;
+  --fondo-secundario: #0d1525;
+  --tarjeta: #111c2e;
+  --azul: #168cff;
+  --azul-hover: #0874df;
+  --texto: #e8eef8;
+  --texto-secundario: #91a2b9;
+  --borde: #24344d;
+  --rojo: #ef4444;
+  --verde: #16a36a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--azul);
+  color: white;
+}
+
+#root {
+  min-height: 100vh;
+}
