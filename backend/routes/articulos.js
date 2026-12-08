@@ -23,15 +23,14 @@ router.post('/', async (req, res) => {
             nombre,
             modelo,
             precio,
-            stock,
             fabricante_id
         } = req.body;
 
         const [resultado] = await conexion.query(
             `INSERT INTO articulos
             (nombre, modelo, precio, stock, fabricante_id)
-            VALUES (?, ?, ?, ?, ?)`,
-            [nombre, modelo, precio, stock, fabricante_id]
+            VALUES (?, ?, ?, 0, ?)`,
+            [nombre, modelo, precio, fabricante_id]
         );
 
         res.json({
@@ -50,7 +49,6 @@ router.put('/:id', async (req, res) => {
             nombre,
             modelo,
             precio,
-            stock,
             fabricante_id
         } = req.body;
 
@@ -58,9 +56,9 @@ router.put('/:id', async (req, res) => {
 
         const [resultado] = await conexion.query(
             `UPDATE articulos
-            SET nombre=?, modelo=?, precio=?, stock=?, fabricante_id=?
+            SET nombre=?, modelo=?, precio=?, fabricante_id=?
             WHERE id=?`,
-            [nombre, modelo, precio, stock, fabricante_id, id]
+            [nombre, modelo, precio, fabricante_id, id]
         );
 
         res.json({
